@@ -1,8 +1,8 @@
 class Fishtank < Formula
   desc "Fishtank in your terminal"
   homepage "https://github.com/gysahlgreene/fishtank"
-  url "https://github.com/gysahlgreene/fishtank/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "6f44541373b4389bc5a0e548854fee241348423ac1124ac6261a96edacb3d4fc"
+  url "https://github.com/gysahlgreene/fishtank/archive/refs/tags/v0.1.1.tar.gz"
+  sha256 "f12443203ea12f3cbe43353bd7e17b51b78ca731be505475b48d09b30fe37aee"
   license "MIT"
 
   depends_on "rust" => :build
